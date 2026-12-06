@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi, I'm İdil 👋
+
+Bioengineering student at Gebze Technical University.
+I'm interested in single-cell and spatial transcriptomics analysis in R.
+
+## 📖 Featured
+- [RNA-seq the Tutorial](https://idilseker.github.io/rnaseq-tutorial/): a beginner-friendly bulk RNA-seq and scRNA-seq tutorial in R, with every line of code explained.
 
 <!--
 **idilseker/idilseker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
